@@ -48,4 +48,7 @@ app.*.map.json
 .widget_preview/
 
 # Firebase
+# Configuración de Firebase (si decides excluirla del repo)
 lib/firebase_options.dart
+**/firebase_options.dart
+android/app/google-services.json
