@@ -48,4 +48,4 @@ app.*.map.json
 .widget_preview/
 
 # Firebase
-/lib/firebase_options.dart
+lib/firebase_options.dart
